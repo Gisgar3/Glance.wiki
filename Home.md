@@ -1,7 +1,7 @@
 Welcome to the **Glance** wiki! All information regarding **Glance** can be found here. This includes documentation, the history of **Glare**, as well as the team behind the project and so much more!
 
 # History
-**Glance** started off as a project for a hackathon called **[Hack Upstate](https://hackupstate.com/home)**; it was the 14th installment of the event hosted in Syracuse, NY. **Gavin R. Isgar**, a local developer in the area, was working on the project solely, using his self-taught skills to develop a web-application that can be used to easily configure bots without needing any coding experience.
+**Glance** started off as a project for a hackathon called **[Hack Upstate](https://hackupstate.com/home)**; it was the 14th installment of the event hosted in Syracuse, NY. **Gavin R. Isgar**, a local developer in the area, was working on the project solely, using his self-taught skills to develop a web-application that can be used to easily configure server bots without needing any coding experience.
 ![Gavin working on Glance](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72673241_1892352330897792_6554303050712875008_o.jpg)
 **The solution was simple:** Many streamers and their communities have mentioned the difficulties regarding setting up bots in their servers to do exactly what they want them to do. The process has been known as *too complex* or *a hassle*. With a human-readable GUI experience, those issues should no longer exist.
 ![Gavin, pictured in yellow, setting up Glance for the first time](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72535072_1892348867564805_9140624380886253568_o.jpg)
