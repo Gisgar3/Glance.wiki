@@ -1,1 +1,14 @@
-Welcome to the Glance wiki!
+Welcome to the **Glance** wiki! All information regarding **Glance** can be found here. This includes documentation, the history of **Glare**, as well as the team behind the project and so much more!
+
+# History
+**Glance** started off as a project for a hackathon called **[Hack Upstate](https://hackupstate.com/home)**; it was the 14th installment of the event hosted in Syracuse, NY. **Gavin R. Isgar**, a local developer in the area, was working on the project solely, using his self-taught skills to develop a web-application that can be used to easily configure bots without needing any coding experience.
+![Gavin working on Glance](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72673241_1892352330897792_6554303050712875008_o.jpg)
+**The solution was simple:** Many streamers and their communities have mentioned the difficulties regarding setting up bots in their servers to do exactly what they want them to do. The process has been known as *too complex* or *a hassle*. With a human-readable GUI experience, those issues should no longer exist.
+![Gavin, pictured in yellow, setting up Glance for the first time](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72535072_1892348867564805_9140624380886253568_o.jpg)
+**Glance's** primary advantage is the ability to allow channel moderators to customize the bot experience *without* writing code or remembering specific prefixes or syntax. With an easy-to-navigate GUI, setting up bots has never been easier!
+![Gavin presenting and demoing Glance to Hack Upstate participants and judges](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72040557_1892353417564350_8162958059014979584_o.jpg)
+After the judges' deliberation, it was determined that **Glance** had won the **["Best Effort Hack"](https://github.com/Gisgar3/Glance/wiki/Awards#hack-upstate-xiv--best-effort-hack)** award at **Hack Upstate XIV** for a $100 payout. *Extra event pictures can be viewed below.*
+![Gavin standing in front of the Hack Upstate sign](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/71742440_1892354900897535_512389443793977344_n.jpg)
+![Gavin speaking with a fellow developer, Bill Taylor](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/71839359_1892355184230840_4550489430313402368_o.jpg)
+![Gavin speaking with a fellow developer, Issah](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72119993_1892349214231437_8978037942924607488_n.jpg)
+![Gavin speaking with a fellow developer, Issah](https://raw.githubusercontent.com/Gisgar3/Glance/master/assets/history/72464740_1892349107564781_9104739465271705600_o.jpg)
